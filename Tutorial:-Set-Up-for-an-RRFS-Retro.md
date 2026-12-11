@@ -57,7 +57,31 @@ test authentication from that HPC system. Use your fork's SSH URL.
    `jdiag_*.nc` files for a cycle you plan to process.
 
 
+### Edit `config.yaml`
 
+Update the fields below and keep the other settings from the repository
+template. This example processes one day of the Gaea retrospective.
+
+```yaml
+mode: retro
+
+retro:
+  start_time: "2024050200"
+  end_time: "2024050223"
+
+experiment:
+  name: gaea_retro_demo
+  data_types: "t187,q187,ps187,uv287,t120,q120,uv220,t133,q133,uv233"
+  data_path: /path/to/your/retro/com/rrfs/version/
+  cycle_path_pattern: "{data_path}/rrfs.{ymd}/{hour}/jedivar/det/"
+  domain: "True"
+```
+
+- Use quoted `YYYYMMDDHH` values in UTC. Both endpoints are included.
+- Set `data_path` to your experiment's COM path and adjust
+  `cycle_path_pattern` to match the directory containing `jdiag_*.nc`.
+- Use a distinct `experiment.name` for each experiment. The default output
+  directory for the hourly text summaries is `data/<experiment.name>/`.
 
 
 
