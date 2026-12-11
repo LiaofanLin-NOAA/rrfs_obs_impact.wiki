@@ -21,3 +21,19 @@ experiment on Gaea C6 or Ursa and display the results on GitHub Pages.
    repository name. Commit both edits to `main`.
 4. Once Pages deploys, open **Settings → Pages → Visit site**.
    [Open the RRFS Observation Impact demo](https://liaofanlin-noaa.github.io/rrfs_obs_impact_demo/)
+
+### On Gaea C6 or Ursa
+
+Clone your fork on the system where the JEDI diagnostics are stored.
+For the demo repository:
+
+```bash
+git clone https://github.com/LiaofanLin-NOAA/rrfs_obs_impact_demo.git
+cd rrfs_obs_impact_demo
+```
+
+If you plan to use `--publish` with SSH, set the clone's remote once and
+test authentication from that HPC system. Use your fork's SSH URL.
+
+
+
