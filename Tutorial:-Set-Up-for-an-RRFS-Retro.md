@@ -97,6 +97,9 @@ MACHINE=gaeac6 bash run.sh config.yaml
 MACHINE=ursa bash run.sh config.yaml
 ```
 
+To display the local summaries on GitHub Pages, commit and push the files under `data/<experiment.name>/`, or rerun the same command with `--publish`.
+
+
 **Generate and publish summaries to GitHub**
 
 ```bash
