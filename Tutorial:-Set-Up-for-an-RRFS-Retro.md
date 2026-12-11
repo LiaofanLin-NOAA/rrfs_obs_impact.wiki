@@ -112,8 +112,40 @@ MACHINE=ursa bash run.sh config.yaml --publish
 locally first, a second run with `--publish` can publish the existing
 summaries.
 
+## 3. Register the experiment and view the results
+
+### Add the experiment to the dashboard
+
+Edit `docs/experiments.txt` in your fork and commit the change to `main`.
+The first field must match `experiment.name` and the folder under `data/`.
+The second field is the label shown in the dashboard.
+
+```text
+# folder | display label | optional URL of data folder
+gaea_retro_demo|RRFS demo (Gaea)
+ursa_retro_demo|RRFS demo (Ursa)
+```
+
+Two fields are enough when `DEFAULT_ROOT` points to the repository that
+contains your summaries. Use the optional third field to give an experiment
+a different raw data folder URL.
 
 
+### Open the GitHub Pages dashboard
+
+1. On **Observation Impact**, select the experiment, enter the start and end
+   dates and hours in UTC, and click **Display**. Check **Available / requested
+   cycles**, then compare **Total impact / cycle**, **Observation count / cycle**,
+   and **Impact / observation**.
+2. On **OMB/OMA Time Series**, select the experiment and enter the same UTC
+   window. Click **Display**. Choose one observation type from the
+   **Data type** dropdown or click **Display all data types**. The plots show
+   hourly observation counts and the minimum, mean, and maximum OMB/OMA
+   departures when those statistics are available.
+
+To retire an experiment from your dashboard, remove its entry from
+`docs/experiments.txt`. You can also remove its published summary folder
+from your fork if you no longer need those reports.
 
 
 
