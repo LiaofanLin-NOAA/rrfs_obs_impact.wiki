@@ -39,7 +39,7 @@ test authentication from that HPC system. Use your fork's SSH URL.
 
 ## 2. Set up each retrospective experiment
 
-### Check the RRFS experiment
+### 2.1. Check the RRFS experiment
 
 1. In the RRFS workflow's `exp` directory, check `RETRO_PERIOD` in
    `exp.setup`. For example:
@@ -57,7 +57,7 @@ test authentication from that HPC system. Use your fork's SSH URL.
    `jdiag_*.nc` files for a cycle you plan to process.
 
 
-### Edit `config.yaml`
+### 2.2. Edit `config.yaml`
 
 Update the fields below and keep the other settings from the repository
 template. This example processes one day of the Gaea retrospective.
@@ -83,7 +83,7 @@ experiment:
 - `data_path`: Set to the experiment’s COM directory.
 - `cycle_path_pattern`: (Optional) Adjust only if the default pattern points to a different directory from the one containing the cycle’s `jdiag_*.nc` files.
 
-### Run the monitor
+### 2.3. Run the monitor
 
 Use the command for the HPC system hosting your diagnostics.
 
@@ -114,7 +114,7 @@ summaries.
 
 ## 3. Register the experiment and view the results
 
-### Add the experiment to the dashboard
+### 3.1. Add the experiment to the dashboard
 
 Edit `docs/experiments.txt` in your fork and commit the change to `main`.
 The first field must match `experiment.name` and the folder under `data/`.
@@ -131,7 +131,7 @@ contains your summaries. Use the optional third field to give an experiment
 a different raw data folder URL.
 
 
-### Open the GitHub Pages dashboard
+### 3.2. Open the GitHub Pages dashboard
 
 1. On **Observation Impact**, select the experiment, enter the start and end
    dates and hours in UTC, and click **Display**. Check **Available / requested
