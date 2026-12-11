@@ -77,11 +77,44 @@ experiment:
 ```
 
 - `mode`: Set to `retro` for retrospective experiments.
-- `start_time` and `end_time`: Enter quoted `YYYYMMDDHH` values in UTC. Both endpoints are included.
+- `start_time` and `end_time`: Enter quoted `YYYYMMDDHH` values in UTC. 
 - `name`: Choose a unique name for each experiment. By default, hourly text summaries are saved to `data/<experiment.name>/`.
 - `data_types`: Copy the **Assimilated observations** list from `checkDA` exactly as reported.
 - `data_path`: Set to the experiment’s COM directory.
 - `cycle_path_pattern`: (Optional) Adjust only if the default pattern points to a different directory from the one containing the cycle’s `jdiag_*.nc` files.
+
+### Run the monitor
+
+Use the command for the HPC system hosting your diagnostics.
+
+**Generate summaries locally**
+
+```bash
+# Gaea C6
+MACHINE=gaeac6 bash run.sh config.yaml
+
+# Ursa
+MACHINE=ursa bash run.sh config.yaml
+```
+
+**Generate and publish summaries to GitHub**
+
+```bash
+# Gaea C6
+MACHINE=gaeac6 bash run.sh config.yaml --publish
+
+# Ursa
+MACHINE=ursa bash run.sh config.yaml --publish
+```
+
+`--publish` requires the local `main` branch and working push access to
+`origin`. It commits new hourly summaries and pushes to GitHub. If you ran
+locally first, a second run with `--publish` can publish the existing
+summaries.
+
+
+
+
 
 
 
