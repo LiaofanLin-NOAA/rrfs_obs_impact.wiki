@@ -35,5 +35,29 @@ cd rrfs_obs_impact_demo
 (Optional) If you plan to use `--publish` with SSH, set the clone's remote once and
 test authentication from that HPC system. Use your fork's SSH URL.
 
+## 2. Set up each retrospective experiment
+
+### Check the RRFS experiment
+
+1. In the RRFS workflow's `exp` directory, check `RETRO_PERIOD` in
+   `exp.setup`. For example:
+
+   ```bash
+   export RETRO_PERIOD="2024050200-2024052800"
+   ```
+
+   Choose the portion of that period you want to process in the monitor.
+2. Load the `pyDAmonitor` Python environment used for `checkDA`. Run `checkDA`
+   for your experiment and copy the **Assimilated observations** list exactly
+   as reported. The Gaea demo uses
+   `t187,q187,ps187,uv287,t120,q120,uv220,t133,q133,uv233`.
+3. Locate the experiment's COM directory and verify the path to the
+   `jdiag_*.nc` files for a cycle you plan to process.
+
+
+
+
+
+
 
 
