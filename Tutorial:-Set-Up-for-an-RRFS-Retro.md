@@ -77,7 +77,7 @@ experiment:
 ```
 
 - `mode`: Set to `retro` for retrospective experiments.
-- `start_time` and `end_time`: Enter quoted `YYYYMMDDHH` values in UTC. 
+- `start_time` and `end_time`: Enter quoted `YYYYMMDDHH` values in UTC. The script checks the start cycle and the end cycle, plus every hour in between.
 - `name`: Choose a unique name for each experiment. By default, hourly text summaries are saved to `data/<experiment.name>/`.
 - `data_types`: Copy the **Assimilated observations** list from `checkDA` exactly as reported.
 - `data_path`: Set to the experiment’s COM directory.
