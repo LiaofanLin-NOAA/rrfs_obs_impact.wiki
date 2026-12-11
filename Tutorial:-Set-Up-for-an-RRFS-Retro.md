@@ -74,14 +74,15 @@ experiment:
   data_types: "t187,q187,ps187,uv287,t120,q120,uv220,t133,q133,uv233"
   data_path: /path/to/your/retro/com/rrfs/version/
   cycle_path_pattern: "{data_path}/rrfs.{ymd}/{hour}/jedivar/det/"
-  domain: "True"
 ```
 
-- Use quoted `YYYYMMDDHH` values in UTC. Both endpoints are included.
-- Set `data_path` to your experiment's COM path and adjust
-  `cycle_path_pattern` to match the directory containing `jdiag_*.nc`.
-- Use a distinct `experiment.name` for each experiment. The default output
-  directory for the hourly text summaries is `data/<experiment.name>/`.
+- `mode`: Set to `"retro"` for retrospective experiments.
+- `start_time` and `end_time`: Enter quoted `YYYYMMDDHH` values in UTC. Both endpoints are included.
+- `name`: Choose a unique name for each experiment. By default, hourly text summaries are saved to `data/<experiment.name>/`.
+- `data_types`: Copy the **Assimilated observations** list from `checkDA` exactly as reported.
+- `data_path`: Set to the experiment’s COM directory.
+- `cycle_path_pattern`: (Optional) Adjust only if the default pattern points to a different directory from the one containing the cycle’s `jdiag_*.nc` files.
+
 
 
 
