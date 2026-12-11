@@ -1,2 +1,14 @@
 Use this tutorial to process MPAS-JEDI diagnostics from an RRFS retrospective
 experiment on Gaea C6 or Ursa and display the results on GitHub Pages.
+
+### On GitHub
+
+1. Fork [rrfs_obs_impact](https://github.com/LiaofanLin-NOAA/rrfs_obs_impact)
+   into your GitHub account.
+2. In your fork, open **Settings → Pages**. Under **Build and deployment**,
+   choose **Deploy from a branch**, select **`main`** and **`/docs`**, then
+   click **Save**. This is a one-time setup for the repository. The first
+   deployment may take a few minutes.
+3. In both `docs/index.html` and `docs/obs_impact_time_series.html`, set
+   `DEFAULT_ROOT` to the raw URL of the `data/` directory in your fork.
+   Keep the trailing slash. The demo repository uses:
