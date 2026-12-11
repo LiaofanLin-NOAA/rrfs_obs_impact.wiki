@@ -1,6 +1,8 @@
 Use this tutorial to process MPAS-JEDI diagnostics from an RRFS retrospective
 experiment on Gaea C6 or Ursa and display the results on GitHub Pages.
 
+## 1. One-time setup
+
 ### On GitHub
 
 1. Fork [rrfs_obs_impact](https://github.com/LiaofanLin-NOAA/rrfs_obs_impact)
