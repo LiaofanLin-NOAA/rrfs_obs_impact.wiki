@@ -3,7 +3,7 @@ experiment on Gaea C6 or Ursa and display the results on GitHub Pages.
 
 ## 1. One-time setup
 
-### On GitHub
+### 1.1. On GitHub
 
 1. Fork [rrfs_obs_impact](https://github.com/LiaofanLin-NOAA/rrfs_obs_impact)
    into your GitHub account.
@@ -24,7 +24,7 @@ experiment on Gaea C6 or Ursa and display the results on GitHub Pages.
 4. Once Pages deploys, open **Settings → Pages → Visit site**.
    [Open the RRFS Observation Impact demo](https://liaofanlin-noaa.github.io/rrfs_obs_impact_demo/)
 
-### On Gaea C6 or Ursa
+### 1.2. On Gaea C6 or Ursa
 
 Clone your fork on the system where the JEDI diagnostics are stored.
 For the demo repository:
