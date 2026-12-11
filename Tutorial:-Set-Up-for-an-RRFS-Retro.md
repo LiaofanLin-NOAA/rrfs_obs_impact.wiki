@@ -76,7 +76,7 @@ experiment:
   cycle_path_pattern: "{data_path}/rrfs.{ymd}/{hour}/jedivar/det/"
 ```
 
-- `mode`: Set to `"retro"` for retrospective experiments.
+- `mode`: Set to `retro` for retrospective experiments.
 - `start_time` and `end_time`: Enter quoted `YYYYMMDDHH` values in UTC. Both endpoints are included.
 - `name`: Choose a unique name for each experiment. By default, hourly text summaries are saved to `data/<experiment.name>/`.
 - `data_types`: Copy the **Assimilated observations** list from `checkDA` exactly as reported.
