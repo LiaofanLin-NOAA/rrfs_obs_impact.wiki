@@ -30,8 +30,8 @@ Clone your fork on the system where the JEDI diagnostics are stored.
 For the demo repository:
 
 ```bash
-git clone https://github.com/LiaofanLin-NOAA/rrfs_obs_impact_demo.git
-cd rrfs_obs_impact_demo
+git clone https://github.com/YourAccount/rrfs_obs_impact.git
+cd rrfs_obs_impact
 ```
 
 (Optional) If you plan to use `--publish` with SSH, set the clone's remote once and
