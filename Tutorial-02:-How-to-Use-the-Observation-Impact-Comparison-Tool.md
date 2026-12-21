@@ -16,7 +16,7 @@ On the **Obs. Impact Comparison** page, select the two experiments under **Exper
 Some observation types may be available in only one of the two experiments. To focus on observation types common to both experiments, enter the names of the observation types to be excluded in the **Exclude observation types** field, separated by commas (e.g., `adpsfc_ps181,adpsfc_ps187`).  The comparison figures will update automatically without requiring another click on **Display**, as shown in Figure 2.
 
 <p align="center">
-  <img src="images/tutorial02/fig01.png" width="90%">
+<img src="images/tutorial02/fig01.png" width="90%">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ Some observation types may be available in only one of the two experiments. To f
 
 
 <p align="center">
-  <img src="images/tutorial02/fig02.png" width="90%">
+<img src="images/tutorial02/fig02.png" width="90%">
 </p>
 
 <p align="center">
