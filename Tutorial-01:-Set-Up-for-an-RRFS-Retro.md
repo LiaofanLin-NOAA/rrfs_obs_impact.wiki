@@ -49,7 +49,7 @@ test authentication from that HPC system. Use your fork's SSH URL.
    ```
 
    Choose the portion of that period you want to process in the monitor.
-2. Load the `pyDAmonitor` Python environment used for [`checkDA`](https://github.com/RRFSx/qrocoto/wiki/qrocoto#45-checkda). Run `checkDA`
+2. Load the `pyDAmonitor` Python environment used for [`checkDA`](https://github.com/RRFSx/qrocoto/wiki/qrocoto#45-checkda). Run `checkDA ./`
    for your experiment and copy the **Assimilated observations** list exactly
    as reported. The Gaea demo uses
    `t187,q187,ps187,uv287,t120,q120,uv220,t133,q133,uv233`.
