@@ -20,7 +20,7 @@ Some observation types may be available in only one of the two experiments. To f
 </p>
 
 <p align="center">
-*Figure 1. Observation impact comparison between two RRFS retros over the same time window.*
+Figure 1. Observation impact comparison between two RRFS retros over the same time window.
 </p>
 
 
@@ -29,5 +29,5 @@ Some observation types may be available in only one of the two experiments. To f
 </p>
 
 <p align="center">
-*Figure 2. Observation impact comparison between the same two RRFS retros after excluding selected observation types.*
+Figure 2. Observation impact comparison between the same two RRFS retros after excluding selected observation types.
 </p>
